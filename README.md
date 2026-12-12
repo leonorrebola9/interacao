@@ -1,4 +1,4 @@
-# Interação com Modelos em Larga Escala
+# Interação com Modelos em Larga Escala - Projetos
 
 Repositório com os dois trabalhos práticos da unidade curricular **Interação com Modelos em Larga Escala**, do curso de **Inteligência Artificial e Ciência de Dados** (Universidade da Beira Interior).
 
